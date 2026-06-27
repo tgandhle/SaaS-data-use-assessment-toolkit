@@ -1,0 +1,5 @@
+vendor_name,vendor_product,date_assessed,assessor,decision_owner,data_categories,ai_feature_scope,model_provider,model_tier,subprocessors_reviewed,contract_sections_reviewed,retention_period,evidence_received,d1_model_ownership_tier,d2_scope_of_restriction,d3_carveout,d4_subprocessor_flowdown,d5_retention_deletion,d6_embeddings,d7_human_review,d8_audit_attestation,overall_rating,open_risks,required_contract_changes,next_review_date,notes
+Example Vendor Inc,ExampleAI Assistant,2026-06-27,J. Smith,Head of Procurement,"prompts, uploaded files, outputs",In-product AI assistant and search,Third-party (Provider X),Enterprise API,Yes,"DPA sec 4, 8, 11",30 days,SOC 2 Type 2 (2025),Green,Yellow,Red,Yellow,Green,Yellow,Yellow,Yellow,Hold,"Broad anonymization carve-out in DPA sec 8; no flow-down to model provider; embeddings reuse unclear","Negotiate R1, R2, R3, O5",2026-12-27,"Do not sign until carve-out and flow-down resolved"
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
